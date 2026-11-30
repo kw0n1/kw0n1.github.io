@@ -9,7 +9,7 @@ import type {
 export const siteConfig: SiteConfig = {
 	title: "$cd",
 	subtitle: "/kwonhan.log",
-	lang: "en", // Language code, e.g. 'en', 'zh_CN', 'ja', etc.
+	lang: "ko", // Language code, e.g. 'en', 'zh_CN', 'ja', etc.
 	themeColor: {
 		hue: 250, // Default hue for the theme color, from 0 to 360. e.g. red: 0, teal: 200, cyan: 250, pink: 345
 		fixed: false, // Hide the theme color picker for visitors
@@ -89,7 +89,7 @@ export const navBarConfig: NavBarConfig = {
 export const profileConfig: ProfileConfig = {
 	avatar: "assets/images/mew.gif", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
 	name: "kwonhan",
-	bio: "환영해오 uu",
+	bio: "뉴비생활기",
 	links: [
 		// {
 		// 	// 프로필 칸 아이콘
