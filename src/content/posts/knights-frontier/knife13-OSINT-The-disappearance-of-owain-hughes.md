@@ -231,7 +231,7 @@ Emina와 직접 연락이 닿았고 이야기를 나눴을 때, Tesco 앞에서 
 
 ![](./img/13/q14-3.png)
 구글 지도에 검색해보면 이 위치가 나오고 조금만 위로 올리면 (또는 뒤에 statue를 추가해서 검색하면) 동상이 존재함과 이름을 확인할 수 있다.
-![](image.png)
+![](./img/13/q14-4.png)
 동상의 모티브가 된 사람의 이름은 David Davies이다. 
 
 :spoiler[osintuk{David_Davies}]
