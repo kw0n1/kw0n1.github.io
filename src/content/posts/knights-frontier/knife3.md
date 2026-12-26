@@ -4,7 +4,7 @@ published: 2026-11-09
 updated: 2026-11-16
 description: 'Android 센서 프레임 워크를 이용한 전력 부채널 공격'
 image: './img/3/pre.png'
-tags: [논문 리뷰]
+tags: [논문 리뷰, Knights Frontier]
 category: 논문||컨퍼런스
 draft: false 
 lang: 'ko'

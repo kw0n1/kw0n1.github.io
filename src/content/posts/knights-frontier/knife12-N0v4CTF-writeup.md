@@ -3,7 +3,7 @@ title: '[CTF] N0v4CTF writeup'
 published: 2026-11-28
 description: '첫 CTF 입니다 와~...'
 image: ''
-tags: [knights Frontier]
+tags: [Knights Frontier]
 category: 'CTF||Wargame'
 draft: false 
 lang: 'ko'

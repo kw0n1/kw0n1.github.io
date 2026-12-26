@@ -3,7 +3,7 @@ title: knife9-보안사고사례분석
 published: 2026-11-23
 description: ''
 image: ''
-tags: []
+tags: [Knights Frontier]
 category: ''
 draft: true  
 lang: ''

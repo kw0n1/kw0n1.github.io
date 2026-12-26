@@ -3,7 +3,7 @@ title: '[판례 분석] 접근제어실패로 20명밖에 유출되지 않았는
 published: 2026-11-30
 description: '개인정보보호법판례분석 — 위메프의 이벤트 페이지 접근 제어 실패(대법원 2022두68923)'
 image: ''
-tags: [knights Frontier]
+tags: [Knights Frontier]
 category: '블로그||기술문서'
 draft: false 
 lang: ''

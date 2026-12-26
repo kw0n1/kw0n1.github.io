@@ -3,7 +3,7 @@ title: CopyFail(CVE-2026-31431) — 리눅스 LPE 취약점 분석
 published: 2026-11-23
 description: ''
 image: ''
-tags: []
+tags: [Knights Frontier]
 category: 'Bug Bounty'
 draft: true  
 lang: ''

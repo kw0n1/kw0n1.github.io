@@ -3,7 +3,7 @@ title: Broken Access Control
 published: 2026-11-25
 description: 'OWASP Top 10 보안 동향 분석'
 image: ''
-tags: [knights Frontier]
+tags: [Knights Frontier]
 category: '블로그||기술문서'
 draft: false 
 lang: ''
