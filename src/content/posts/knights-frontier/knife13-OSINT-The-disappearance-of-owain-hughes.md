@@ -4,7 +4,7 @@ published: 2026-12-25
 description: 'UK OSINT COMMUNITY - THE DISAPPEARANCE OF OWAIN HUGHES solutions'
 image: ''
 tags: [OSINT, Knights Frontier]
-category: ''
+category: 'CTF||Wargame'
 draft: false 
 lang: ''
 ---
@@ -239,4 +239,5 @@ Emina와 직접 연락이 닿았고 이야기를 나눴을 때, Tesco 앞에서 
 ---
 
 # 후기
+![](./img/13/all-solve.png)
 OSINT라는 카테고리를 지난 대회로 처음 알게 되었다. 평소에 추리하는 것들을 좋아하는 편이라 풀면서 재미있었다. ~스토킹하는 기분이랄까~ 저..이미지로 장소 추리하는게 너무 어렵게? 느껴진다. 심심할 때 게임 하지 말고 오신트 문제 풀면 딱 좋을 것 같다.
