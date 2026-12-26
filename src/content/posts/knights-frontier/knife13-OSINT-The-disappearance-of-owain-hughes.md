@@ -225,7 +225,7 @@ Emina와 직접 연락이 닿았고 이야기를 나눴을 때, Tesco 앞에서 
 
 ![](./img/13/q14-1.png)
 아.. 뒷모습 어렵다  
-일단 구글 렌즈에 던져주고 비슷한 동상을 찾는 도중 마주쳤다 이 녀석!!...
+일단 구글 렌즈에 던져주고 비슷한 동상을 찾는 도중 마주쳤다. 요놈 잡았다
 ![](./img/13/q14-2.png)
 `Former Barry Dock Office, Barry, Wales. Exterior Open daily. Free entry.` 라고 한다. 장소는 Former Barry Dock Office, Barry, Wales인가 보다.
 
